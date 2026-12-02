@@ -1,0 +1,5 @@
+,Registros_Afetados,Percentual_%
+Nulos em passenger_count,140162,4.73
+Datas fora de Jan/2024,18,0.0
+Valor total <= 0 (estornos/erros),35920,1.21
+Distância <= 0 ou > 100 milhas,60430,2.04
